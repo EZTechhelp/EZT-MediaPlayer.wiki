@@ -9,4 +9,4 @@ WIP - Wiki Coming Soon...
 * WIP
 
 ## FAQ
-Find answers to Frequently Asked Questions in our [FAQ](https://github.com/EZTechhelp/EZT-MediaPlayer/wiki/Home/FAQ).
+Find answers to Frequently Asked Questions in our [FAQ](https://github.com/EZTechhelp/EZT-MediaPlayer/wiki/FAQ).
