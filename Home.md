@@ -1,5 +1,7 @@
 WIP - Wiki Coming Soon...
 
+[[link]]
+
 ## Available Versions
 
 * [Installer - BETA](https://github.com/EZTechhelp/EZT-MediaPlayer)
