@@ -1,6 +1,10 @@
-## QA Testing
+## Access to QA Builds 
 
-If you wish to help with testing, contact me at mdodge@eztechhelp.com. Those willing to be testers will get access to private QA builds that include extra features and development APIs. See below for additional notes and information specific to QA builds
+If you wish to help with testing, contact me at mdodge@eztechhelp.com. Those willing to be testers will get access to private QA builds that include extra features and development APIs. 
+
+## QA Build Notes
+
+See below for additional notes and information specific to QA builds
 
 - Spotify, YouTube and Twitch features all work without needing to set up your own APIs. You still have to provide your own credentials for those services of course.
 - An in-app Feedback/Bug submission form system is included for QA builds, so you can easily submit logs or troubleshooting information directly from the app. Supports attaching files such as screenshots
