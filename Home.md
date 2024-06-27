@@ -8,5 +8,5 @@ WIP - Wiki Coming Soon...
 ## Contributors and Credits
 * WIP
 
-## Help Documentation and How-To's
-* WIP
+## FAQ
+Find answers to Frequently Asked Questions in our [FAQ](https://github.com/EZTechhelp/EZT-MediaPlayer/wiki/Home/FAQ).
