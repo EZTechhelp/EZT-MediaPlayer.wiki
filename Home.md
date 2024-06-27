@@ -1,6 +1,16 @@
 WIP - Wiki Coming Soon...
 
-[[link]]
+.Available Versions
+[%collapsible]
+====
+. link:./installerbeta[Installer - BETA]
+. link:./source[Source]
+====
+.Contributors and Credits
+[%collapsible]
+====
+
+====
 
 ## Available Versions
 
